@@ -1,6 +1,8 @@
 Here are some screenshots depicting the syntax highlighting in action
 
-# Sublime Text (Solarized Dark Theme)
+# Syntax
 
-## PL/SQL Package
+## SQL*Loader
+![](https://github.com/amox-mx/lang.oracle.syntax/blob/master/misc/screenshots/syntax_sqlldr.png)
+
 
