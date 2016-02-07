@@ -29,8 +29,9 @@ Edit the file in Sublime text and add entries for your environments based on the
 
 
 You only need to modify the following
-Name - Text you want to appear when selecting the environment to execute a script in
-scott/tiger@demo.world - user/password@tnsnames.alias
+
+- Name - Text you want to appear when selecting the environment to execute a script in
+- scott/tiger@demo.world - user/password@tnsnames.alias
 
 # Execute a SQL\*Plus script with SQL*Plus
 
