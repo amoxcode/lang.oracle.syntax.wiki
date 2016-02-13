@@ -40,3 +40,5 @@ You only need to modify the following
 Note: This assumes SQL*Plus executable is available
 
 Type CTRL+SHIFT+P, type SQLP and select the appropriate connection.
+
+![](https://github.com/amox-mx/lang.oracle.syntax/blob/master/misc/screenshots/how_to_execute_sqlplus_1.png)
