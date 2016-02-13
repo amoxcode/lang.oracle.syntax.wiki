@@ -12,7 +12,7 @@ Restart Sublime
 
 If the relevant syntax is not selected by default (Oracle Script), click on the lower right of the status bar to show the list of available syntax definitions, select Oracle and then the appropriate syntax.
 
-![](https://github.com/amox-mx/lang.oracle.syntax/blob/master/misc/screenshots/how_to_use_yntax_1.png)
+![](https://github.com/amox-mx/lang.oracle.syntax/blob/master/misc/screenshots/how_to_use_syntax_1.png)
 
 # Define database connections
 
