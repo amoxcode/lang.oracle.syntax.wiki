@@ -2,9 +2,15 @@
 
 From the preferences menu, select Browse Packages...
 
-On the explorer, navigate to the parent folder and look for the Installed Packages folder (create it if not there).
+![](https://github.com/amox-mx/lang.oracle.syntax/blob/master/misc/screenshots/how_to_install_1.png)
+
+On the file explorer, the Packages folder will be open, navigate to the parent folder (Sublime Text 2/3) and look for the Installed Packages folder (create it if not there).
+
+![](https://github.com/amox-mx/lang.oracle.syntax/blob/master/misc/screenshots/how_to_install_2.png)
 
 Download the [Oracle.sublime-package](https://github.com/amox-mx/lang.oracle.syntax/blob/master/downloads/Sublime/Oracle.sublime-package) from the repository into the Installed Packages folder (overwrite if prompted).
+
+![](https://github.com/amox-mx/lang.oracle.syntax/blob/master/misc/screenshots/how_to_install_3.png)
 
 Restart Sublime
 
