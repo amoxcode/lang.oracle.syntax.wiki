@@ -8,7 +8,7 @@ On the file explorer, the Packages folder will be open, navigate to the parent f
 
 ![](https://github.com/amox-mx/lang.oracle.syntax/blob/master/misc/screenshots/how_to_install_2.png)
 
-Download the [Oracle.sublime-package](https://github.com/amox-mx/lang.oracle.syntax/blob/master/downloads/Sublime/Oracle.sublime-package?raw=true) from the repository into the Installed Packages folder (overwrite if prompted).
+Download the [Oracle.sublime-package](https://github.com/amox-mx/lang.oracle.syntax/blob/master/downloads/Sublime/Oracle.sublime-package?raw=true) from the repository and copy it into the Installed Packages folder (overwrite if prompted).
 
 ![](https://github.com/amox-mx/lang.oracle.syntax/blob/master/misc/screenshots/how_to_install_3.png)
 
