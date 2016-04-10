@@ -26,7 +26,7 @@ From the preferences menu, select Browse Packages...
 
 On the explorer, navigate to User folder
 
-Download the [SQLPlus....sublime-build](https://github.com/amox-mx/lang.oracle.syntax/blob/master/src/Sublime/Packages/Oracle/Support/Oracle%20Script/SQLPlus....sublime-build) from the repository into the Installed Packages folder (overwrite if prompted).
+Download the [SQLPlus....sublime-build](https://raw.githubusercontent.com/amox-mx/lang.oracle.syntax/master/src/Sublime/Packages/Oracle/Support/Oracle%20Script/SQLPlus....sublime-build) file from the repository into the Installed Packages folder (overwrite if prompted).
 
 Edit the file in Sublime text and add entries for your environments based on the example provided, e.g.
 
