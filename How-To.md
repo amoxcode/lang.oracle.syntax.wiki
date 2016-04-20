@@ -6,13 +6,21 @@ On Windows, from the preferences menu, select Browse Packages...
 
 On a Mac, from the Sublime Text menu select Preferences/Browse Packages...
 
+![](https://github.com/amox-mx/lang.oracle.syntax/blob/master/misc/screenshots/how_to_install_1_mac.png)
+
 On the file explorer or finder, the Packages folder will be open, navigate to the parent folder (Sublime Text 2/3) and look for the Installed Packages folder (create it if not there).
 
 ![](https://github.com/amox-mx/lang.oracle.syntax/blob/master/misc/screenshots/how_to_install_2.png)
 
+![](https://github.com/amox-mx/lang.oracle.syntax/blob/master/misc/screenshots/how_to_install_2_mac.png)
+
+
 Download the [Oracle.sublime-package](https://github.com/amox-mx/lang.oracle.syntax/blob/master/downloads/Sublime/Oracle.sublime-package?raw=true) from the repository and copy it into the Installed Packages folder (overwrite if prompted).
 
 ![](https://github.com/amox-mx/lang.oracle.syntax/blob/master/misc/screenshots/how_to_install_3.png)
+
+![](https://github.com/amox-mx/lang.oracle.syntax/blob/master/misc/screenshots/how_to_install_3_mac.png)
+
 
 Restart Sublime
 
