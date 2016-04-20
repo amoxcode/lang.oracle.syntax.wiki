@@ -1,10 +1,12 @@
 # Install
 
-From the preferences menu, select Browse Packages...
+On Windows, from the preferences menu, select Browse Packages...
 
 ![](https://github.com/amox-mx/lang.oracle.syntax/blob/master/misc/screenshots/how_to_install_1.png)
 
-On the file explorer, the Packages folder will be open, navigate to the parent folder (Sublime Text 2/3) and look for the Installed Packages folder (create it if not there).
+On a Mac, from the Sublime Text menu select Preferences/Browse Packages...
+
+On the file explorer or finder, the Packages folder will be open, navigate to the parent folder (Sublime Text 2/3) and look for the Installed Packages folder (create it if not there).
 
 ![](https://github.com/amox-mx/lang.oracle.syntax/blob/master/misc/screenshots/how_to_install_2.png)
 
