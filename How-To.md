@@ -43,7 +43,7 @@ Download the [sqlplus.sublime-build](https://raw.githubusercontent.com/amox-mx/l
 Edit the file in Sublime text and add entries for your environments based on the example provided, e.g.
 
         {
-            "name": "Run with SQL*Plus as scott@demo.world",
+            "name": "scott@demo.world",
             "cmd": ["sqlplus", "scott/tiger@demo.world", "@$file"]
         }
 
