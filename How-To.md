@@ -50,8 +50,8 @@ Edit the file in Sublime text and add entries for your environments based on the
 
 You only need to modify the following
 
-- Name - Text you want to appear when selecting the environment to execute a script in
-- scott/tiger@demo.world - user/password@tnsnames.alias
+- "name" - Text you want to appear when selecting the environment to execute a script in
+- "cmd"  - Specify credentials and tnsnames alias, e.g. scott/tiger@demo.world
 
 # Execute a SQL\*Plus script with SQL*Plus
 
