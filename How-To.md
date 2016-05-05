@@ -36,7 +36,9 @@ From the preferences menu, select Browse Packages...
 
 On the explorer, navigate to User folder
 
-Download the [SQLPlus....sublime-build](https://raw.githubusercontent.com/amox-mx/lang.oracle.syntax/master/src/Sublime/Packages/Oracle/Support/Oracle%20Script/SQLPlus....sublime-build) file from the repository into the Installed Packages folder (overwrite if prompted).
+Download the [sqlplus.sublime-build](https://raw.githubusercontent.com/amox-mx/lang.oracle.syntax/master/src/Sublime/Packages/Oracle/Support/Oracle%20Script/sqlplus.sublime-build) file from the repository into the Packages/User folder (overwrite if prompted).
+
+![](https://github.com/amox-mx/lang.oracle.syntax/blob/master/misc/screenshots/define_connections.PNG)
 
 Edit the file in Sublime text and add entries for your environments based on the example provided, e.g.
 
@@ -55,6 +57,6 @@ You only need to modify the following
 
 Note: This assumes SQL*Plus executable is available
 
-Type CTRL+SHIFT+P, type SQLP and select the appropriate connection.
+Press F7 (or CTRL+SHIFT+B or go to Menu Tools/Build With...) and select the appropriate connection.
 
 ![](https://github.com/amox-mx/lang.oracle.syntax/blob/master/misc/screenshots/how_to_execute_sqlplus_1.png)
